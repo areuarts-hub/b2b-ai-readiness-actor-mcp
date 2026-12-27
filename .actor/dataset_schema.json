@@ -1,0 +1,34 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "B2B Leads & AI Opportunity Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "business_name",
+          "ai_opportunity_score",
+          "whatsapp_links",
+          "emails",
+          "phones",
+          "detected_stack",
+          "automation_gaps"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": { "label": "Website", "format": "link" },
+          "business_name": { "label": "Business Name", "format": "text" },
+          "ai_opportunity_score": { "label": "AI Opportunity (0-100)", "format": "number" },
+          "whatsapp_links": { "label": "WhatsApp", "format": "array" },
+          "emails": { "label": "Emails", "format": "array" },
+          "phones": { "label": "Phones", "format": "array" },
+          "detected_stack": { "label": "Detected Stack", "format": "array" },
+          "automation_gaps": { "label": "Missing Automations", "format": "array" }
+        }
+      }
+    }
+  }
+}

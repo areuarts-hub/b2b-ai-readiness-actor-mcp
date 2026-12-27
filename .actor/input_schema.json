@@ -1,0 +1,45 @@
+{
+  "title": "B2B Lead & AI-Readiness Website Intelligence Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Business Website URLs",
+      "type": "array",
+      "description": "List of public business URLs (e.g. restaurants, clinics, e-commerce, SMBs, agencies) to audit and enrich.",
+      "editor": "stringList",
+      "prefill": ["https://apify.com"]
+    },
+    "crawlContactPages": {
+      "title": "Follow Contact / About / Menu Subpages",
+      "type": "boolean",
+      "description": "Automatically discover up to 2 high-value internal pages (/contact, /about, /menu, /pricing) on the same domain to capture hidden emails, WhatsApp links, and Schema.org entities.",
+      "default": true
+    },
+    "maxContactPagesPerSite": {
+      "title": "Max Internal Subpages per Website",
+      "type": "integer",
+      "description": "Upper limit on internal contact/menu subpages fetched per domain.",
+      "default": 2,
+      "minimum": 0,
+      "maximum": 5
+    },
+    "timeoutSecs": {
+      "title": "HTTP Request Timeout (Seconds)",
+      "type": "integer",
+      "description": "Per-page HTTP timeout in seconds.",
+      "default": 15,
+      "minimum": 5,
+      "maximum": 60
+    },
+    "maxMarkdownChars": {
+      "title": "Max Clean Markdown Digest Length",
+      "type": "integer",
+      "description": "Token-friendly character cap for the clean LLM Markdown summary.",
+      "default": 2500,
+      "minimum": 300,
+      "maximum": 15000
+    }
+  },
+  "required": ["urls"]
+}

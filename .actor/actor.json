@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-ai-readiness-extractor",
+  "title": "B2B Lead & AI-Readiness Website Intelligence (MCP Ready)",
+  "description": "Deterministic B2B website auditor for AI agents, n8n workflows, and automation agencies. Extracts verified emails, phones, WhatsApp/Telegram links, Schema.org/JSON-LD, POS/CRM/chat tech stack, clean Markdown digest, and a 0-100 AI Automation Opportunity Score.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "minMemoryMbytes": 256,
+  "defaultRunMemoryMbytes": 512,
+  "defaultRunTimeoutSecs": 1800
+}
