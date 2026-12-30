@@ -4,6 +4,10 @@ Deterministic B2B website intelligence and AI-automation gap auditor designed fo
 
 Unlike raw HTML scrapers that flood LLM context windows with 100k tokens of DOM noise, this Actor extracts **clean, structured business intelligence + a 0–100 AI Automation Opportunity Score** in seconds.
 
+![B2B Lead & AI-Readiness Website Intelligence Demo](assets/demo-readme-loop.gif)
+
+*Live on [Apify Store (`areuarts/b2b-ai-readiness-actor-mcp`)](https://apify.com/areuarts/b2b-ai-readiness-actor-mcp) — Fair Pay-Per-Event (`$0.02` per valid analyzed lead, `$0.00` on failed or SSRF-blocked URLs).*
+
 ## What It Extracts per Business Website
 
 1. **Verified Contact & Instant Messaging Channels**
