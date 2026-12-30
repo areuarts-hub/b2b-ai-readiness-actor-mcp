@@ -1,0 +1,20 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "B2B Lead & AI-Readiness Intelligence Output",
+  "description": "Structured B2B website audits including contacts, WhatsApp/Telegram links, detected tech stack, Schema.org signals, automation gaps, and 0-100 AI Opportunity Score.",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "B2B Leads & AI Opportunity Overview",
+      "description": "Summary table of analyzed business websites ranked by AI Opportunity Score.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "results": {
+      "type": "string",
+      "title": "Full JSON Dataset",
+      "description": "Complete structured JSON records for every analyzed public business website.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
